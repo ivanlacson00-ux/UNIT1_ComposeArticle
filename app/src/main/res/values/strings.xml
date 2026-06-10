@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+
+    <string name="title_jetpack_compose_tutorial">Jetpack Compose tutorial</string>
+    <string name="compose_short_desc">Jetpack Compose is a modern toolkit for building native Android UI. It simplifies and accelerates UI development on Android.</string>
+    <string name="compose_long_desc">Declarative UI: Compose uses a declarative programming model, which means you describe what the UI should look like rather than how to build it. This makes your code more concise and easier to maintain.\n\nLess boilerplate: You no longer need to write XML layouts or manage view hierarchies manually.\n\nLive previews: See your changes instantly in Android Studio without running the app.\n\nInteroperable: You can use Compose together with the existing Android View system.</string>
+</resources>
